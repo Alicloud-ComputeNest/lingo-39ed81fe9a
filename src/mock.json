@@ -1,0 +1,94 @@
+{
+  "behaviorTrail": [
+    {
+      "id": 1,
+      "userId": "user_001",
+      "timestamp": "2023-05-15T09:30:00Z",
+      "page": "首页",
+      "action": "浏览",
+      "duration": 120
+    },
+    {
+      "id": 2,
+      "userId": "user_001",
+      "timestamp": "2023-05-15T09:32:00Z",
+      "page": "产品详情页",
+      "action": "点击",
+      "duration": 85
+    },
+    {
+      "id": 3,
+      "userId": "user_001",
+      "timestamp": "2023-05-15T09:33:30Z",
+      "page": "购物车",
+      "action": "添加商品",
+      "duration": 45
+    },
+    {
+      "id": 4,
+      "userId": "user_001",
+      "timestamp": "2023-05-15T09:35:15Z",
+      "page": "结算页",
+      "action": "提交订单",
+      "duration": 180
+    },
+    {
+      "id": 5,
+      "userId": "user_001",
+      "timestamp": "2023-05-15T09:38:20Z",
+      "page": "支付成功页",
+      "action": "完成支付",
+      "duration": 30
+    }
+  ],
+  "conversionFunnel": [
+    {
+      "step": 1,
+      "name": "访问网站",
+      "value": 10000,
+      "conversionRate": "100%"
+    },
+    {
+      "step": 2,
+      "name": "浏览商品",
+      "value": 7500,
+      "conversionRate": "75%"
+    },
+    {
+      "step": 3,
+      "name": "加入购物车",
+      "value": 3000,
+      "conversionRate": "40%"
+    },
+    {
+      "step": 4,
+      "name": "进入结算",
+      "value": 1800,
+      "conversionRate": "60%"
+    },
+    {
+      "step": 5,
+      "name": "完成支付",
+      "value": 1200,
+      "conversionRate": "66.7%"
+    }
+  ],
+  "heatmapData": [
+    {"x": 100, "y": 80, "value": 80},
+    {"x": 250, "y": 120, "value": 45},
+    {"x": 400, "y": 200, "value": 60},
+    {"x": 150, "y": 300, "value": 90},
+    {"x": 320, "y": 250, "value": 70},
+    {"x": 500, "y": 180, "value": 55},
+    {"x": 200, "y": 400, "value": 85},
+    {"x": 380, "y": 350, "value": 75},
+    {"x": 550, "y": 300, "value": 65},
+    {"x": 420, "y": 150, "value": 50}
+  ],
+  "summaryStats": {
+    "totalVisitors": 10000,
+    "conversionRate": "12%",
+    "avgSessionDuration": "4m 32s",
+    "bounceRate": "32%"
+  }
+}
